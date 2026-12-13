@@ -1,9 +1,9 @@
 ---
-name: oberov-learn
-description: Use when an agent receives an OBEROV Learn brief for a vertical video, a request to revise a card or template, or a produksi.json validation error.
+name: oberov-agent
+description: Use when an agent receives an OBEROV Agent brief for a vertical video, a request to revise a card or template, or a produksi.json validation error.
 ---
 
-# OBEROV Learn · referensi produksi
+# OBEROV Agent · referensi produksi
 
 Satu brief menghasilkan satu `produksi.json`. Agen aktif mengerjakan delapan peran; Python memeriksa hasilnya, menyusun waktu dan menggambar kartu 2D. Semua perintah dijalankan dari akar repo.
 

@@ -68,7 +68,7 @@ def tim(bahan, folder, model=None, sumber=(), template="poster"):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="OBEROV Learn | latihan video kartu teks")
+    parser = argparse.ArgumentParser(description="OBEROV Agent | latihan video kartu teks")
     sumber = parser.add_mutually_exclusive_group()
     sumber.add_argument("--agen", type=Path, metavar="PRODUKSI.json",
                         help="Hasil delapan peran dari agen aktif, tanpa koneksi model")

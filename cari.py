@@ -16,7 +16,7 @@ def cari(kata):
         "srlimit": 3, "srprop": "snippet", "format": "json", "formatversion": 2,
     })
     permintaan = Request(f"{WIKI}/w/api.php?{query}", headers={
-        "User-Agent": "OBEROVLearn/1.1 (https://github.com/EkoPrasetyoAdiNugroho/OBEROV-Learn) Python-urllib",
+        "User-Agent": "OBEROVAgent/1.1 (https://github.com/EkoPrasetyoAdiNugroho/OBEROV-Agent) Python-urllib",
     })
     try:
         with urlopen(permintaan, timeout=15) as respons:

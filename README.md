@@ -1,4 +1,4 @@
-![OBEROV Learn — One Brief. Eight Roles. One Video.](docs/kantor.svg)
+![OBEROV Agent — One Brief. Eight Roles. One Video.](docs/kantor.svg)
 
 <p align="center">
   <a href="#mulai">Mulai</a> &nbsp; · &nbsp;
@@ -8,9 +8,9 @@
   <a href="LICENSE"><code>Lisensi MIT</code></a>
 </p>
 
-# OBEROV Learn
+# OBEROV Agent
 
-**Beri satu ide ke agen AI yang sudah kamu pakai.** Agen itu mengambil delapan peran, dari Produser sampai Publisher. OBEROV Learn menyediakan instruksi, sepuluh desain, dan alat untuk membuat MP4 di laptop.
+**Beri satu ide ke agen AI yang sudah kamu pakai.** Agen itu mengambil delapan peran, dari Produser sampai Publisher. OBEROV Agent menyediakan instruksi, sepuluh desain, dan alat untuk membuat MP4 di laptop.
 
 Ini **edisi belajar mandiri**, bukan aplikasi produksi yang ditampilkan saat showcase. Kamu bisa membuka hasil kerja setiap agen sebagai berkas JSON. Video yang dihasilkan berupa kartu teks 2D tanpa audio. Tidak ada unggahan otomatis.
 
@@ -24,7 +24,7 @@ Ini **edisi belajar mandiri**, bukan aplikasi produksi yang ditampilkan saat sho
 
 **Hasil:** video MP4 vertikal 9:16, 540 × 960, 30 fps, naskah, jadwal kartu, dan draf publikasi di `hasil/`. Agen menyiapkan berkas dan menjalankan render. Laptop memerlukan Python 3.11–3.13 serta dua pustaka untuk video. Pemasangan pustaka pertama kali memerlukan internet.
 
-Kalau aplikasimu hanya mendukung chat, berikan [panduan agen](AGENTS.md), [referensi produksi](.agents/skills/oberov-learn/SKILL.md), [instruksi peran](peran/) dan [contoh lengkap](contoh-tim.json) sebagai konteks. Minta berkas `produksi.json`. Pembuatan MP4 tetap memerlukan akses ke komputer yang bisa menjalankan Python.
+Kalau aplikasimu hanya mendukung chat, berikan [panduan agen](AGENTS.md), [referensi produksi](.agents/skills/oberov-agent/SKILL.md), [instruksi peran](peran/) dan [contoh lengkap](contoh-tim.json) sebagai konteks. Minta berkas `produksi.json`. Pembuatan MP4 tetap memerlukan akses ke komputer yang bisa menjalankan Python.
 
 ## Galeri
 
@@ -64,7 +64,7 @@ Untuk topik faktual, agen bisa memakai pencarian yang tersedia di sesinya atau m
 <details>
 <summary>Referensi teknis untuk agen dan pengguna terminal</summary>
 
-Gunakan [kontrak produksi](.agents/skills/oberov-learn/SKILL.md) dan [contoh delapan jawaban](contoh-tim.json). Contoh berikut untuk PowerShell. Di macOS/Linux gunakan `python3` dan `.venv/bin/python`.
+Gunakan [kontrak produksi](.agents/skills/oberov-agent/SKILL.md) dan [contoh delapan jawaban](contoh-tim.json). Contoh berikut untuk PowerShell. Di macOS/Linux gunakan `python3` dan `.venv/bin/python`.
 
 ```powershell
 py -3.13 belajar.py --agen contoh-tim.json --template piksel --teks
@@ -83,6 +83,6 @@ Mulai di [belajar.py](belajar.py). Ikuti aliran data ke [validasi](agen.py), [pe
 
 ## Lisensi MIT
 
-**OBEROV Learn gratis untuk penggunaan pribadi maupun komersial.** Kamu boleh memakai, mengubah, membagikan ulang, dan menjual salinannya. Sertakan pemberitahuan hak cipta dan teks [lisensi MIT](LICENSE) dalam setiap salinan atau bagian substansial dari perangkat lunak ini.
+**Edisi OBEROV Agent di repo ini gratis untuk penggunaan pribadi maupun komersial.** Kamu boleh memakai, mengubah, membagikan ulang, dan menjual salinannya. Sertakan pemberitahuan hak cipta dan teks [lisensi MIT](LICENSE) dalam setiap salinan atau bagian substansial dari perangkat lunak ini.
 
-Lisensi ini berlaku untuk OBEROV Learn, bukan aplikasi produksi OBEROV Agent. Pustaka, model, dan sumber eksternal mengikuti ketentuan masing-masing.
+Lisensi ini hanya mencakup materi yang disertakan di repo ini, bukan aplikasi produksi yang tampil saat showcase. Pustaka, model, dan sumber eksternal mengikuti ketentuan masing-masing.
