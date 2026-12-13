@@ -1,52 +1,21 @@
-OBEROV LEARN | LISENSI BELAJAR PRIBADI, VERSI 1.0
-Hak cipta (c) 2026 pemegang hak cipta OBEROV Learn.
-Semua hak yang tidak diberikan secara tegas tetap pada pemegang hak.
+MIT License
 
-1. Cakupan
-Lisensi ini berlaku untuk kode, contoh, instruksi peran dan dokumentasi asli
-di edisi OBEROV Learn ("Paket"). Paket ini bukan perangkat lunak sumber
-terbuka. Lisensi ini tidak memberikan akses atau hak atas produk lain,
-layanan, merek, atau kode yang tidak disertakan.
+Copyright (c) 2026 EkoPrasetyoAdiNugroho
 
-2. Izin gratis
-Penerima yang sah memperoleh izin pribadi, non-eksklusif, tidak dapat
-dipindahtangankan, untuk menyalin seperlunya, mempelajari, menjalankan,
-menguji, dan memodifikasi Paket di perangkat sendiri untuk belajar secara
-pribadi dan nonkomersial. Pemberitahuan hak cipta dan lisensi ini harus
-dipertahankan pada salinan dan modifikasi. Hasil latihan boleh ditunjukkan
-secara nonkomersial di kelas atau sesi evaluasi tanpa membagikan Paket.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-3. Penggunaan berbayar
-Penggunaan komersial atas Paket atau modifikasinya memerlukan perjanjian
-lisensi komersial tertulis dengan pemegang hak dan pembayaran sesuai
-perjanjian itu sebelum penggunaan. Contohnya: membuat konten untuk
-monetisasi, mengerjakan pesanan klien, menjalankan proses bisnis, membuka
-layanan berbayar, atau menyertakannya dalam produk yang dijual.
-Biaya, jangka waktu, pengguna dan lingkup hak ditetapkan dalam perjanjian
-tersebut. Akses acara, unduhan Paket, atau pembayaran saja bukan izin.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-4. Batas penggunaan
-Tanpa izin tertulis terpisah, penerima tidak boleh:
-- menyebarluaskan, menerbitkan ulang, menjual, menyewakan, memberikan
-  sublisensi atau membuka akses pihak lain atas Paket, bagian substansialnya
-  maupun modifikasinya, termasuk melalui repositori atau layanan daring;
-- mengizinkan agen AI atau bot menyalin, mengindeks atau menganalisis
-  repositori, atau menyerahkan kode maupun dokumentasinya kepada layanan AI;
-- memakai materi Paket sebagai data pelatihan, penyetelan atau evaluasi
-  model, atau untuk membuat tiruan produk melalui ekstraksi otomatis.
-
-Untuk latihan yang diizinkan di pasal 2, pengguna boleh menggunakan
-instruksi peran contoh atau modifikasinya, masukan dan draf dengan model
-lokal untuk menulis dan menyunting teks. Izin ini tidak mencakup analisis
-kode repositori oleh model.
-
-5. Hak lain dan penghentian
-Lisensi ini tidak mengambil hak atas masukan pengguna, hasil yang secara
-hukum milik pengguna, pengetahuan umum atau karya mandiri. Ketentuan pihak
-ketiga atas pustaka, model dan materi lain tetap berlaku. Lisensi ini tidak
-mengurangi hak yang tidak dapat dibatasi menurut hukum atau hak yang
-berlaku berdasarkan ketentuan platform distribusi.
-
-Izin berdasarkan lisensi ini berakhir jika syaratnya dilanggar. Hentikan
-penggunaan dan hapus salinan yang tidak lagi berizin. Paket disediakan apa
-adanya, tanpa jaminan ketepatan atau kesesuaian, sejauh diizinkan hukum.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

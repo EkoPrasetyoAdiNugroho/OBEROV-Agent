@@ -5,7 +5,7 @@ from datetime import datetime
 import json
 from pathlib import Path
 
-from agen import panggil, periksa
+from agen import baca_produksi, panggil, periksa
 from cari import cari
 from template import GAYA
 
@@ -43,17 +43,9 @@ def proses(bahan, folder, model=None):
 
 
 def tim(bahan, folder, model=None, sumber=(), template="poster"):
-    if not model:
-        print("Simulasi offline: delapan jawaban contoh, tanpa AI atau pencarian.")
-        contoh = json.loads((ROOT / "contoh-tim.json").read_text(encoding="utf-8-sig"))
-        contoh["penulis"] = bahan
-
     def tugas(peran, masukan):
         print(f"  > {peran}")
-        if model:
-            hasil = panggil(peran, model, masukan)
-        else:
-            hasil = periksa(contoh.get(peran), peran)
+        hasil = panggil(peran, model, masukan) if model else bahan[peran]
         if peran == "visual":
             hasil = {**hasil, "template": template}
         nama = "naskah" if peran == "penulis" else peran
@@ -78,14 +70,18 @@ def tim(bahan, folder, model=None, sumber=(), template="poster"):
 def main():
     parser = argparse.ArgumentParser(description="OBEROV Learn | latihan video kartu teks")
     sumber = parser.add_mutually_exclusive_group()
+    sumber.add_argument("--agen", type=Path, metavar="PRODUKSI.json",
+                        help="Hasil delapan peran dari agen aktif, tanpa koneksi model")
     sumber.add_argument("--file", type=Path, help="Naskah JSON")
     sumber.add_argument("--ide", help="Arahan singkat untuk model lokal")
-    parser.add_argument("--tim", action="store_true", help="Delapan peran: simulasi atau Ollama")
+    parser.add_argument("--tim", action="store_true", help="Simulasi contoh atau tim dengan --model")
     parser.add_argument("--template", choices=GAYA, help="Gaya kartu (bawaan: poster)")
-    parser.add_argument("--cari", metavar="KATA", help="Cari di Wikipedia Indonesia, sendiri atau bersama tim AI")
-    parser.add_argument("--model", help="Nama model lokal yang tersedia di Ollama")
+    parser.add_argument("--cari", metavar="KATA", help="Cari cuplikan Wikipedia Indonesia")
+    parser.add_argument("--model", help="Opsional: koneksi langsung ke Ollama lokal, terpisah dari --agen")
     parser.add_argument("--teks", action="store_true", help="Berhenti sebelum membuat MP4")
     args = parser.parse_args()
+    if args.agen and (args.tim or args.model is not None or args.cari is not None):
+        parser.error("--agen hanya dipakai dengan --template atau --teks. Jalankan --cari terpisah.")
     if args.ide is not None and (not args.ide.strip() or not args.model):
         parser.error("--ide harus diisi dan disertai --model.")
     if args.model is not None and (not args.model.strip() or "cloud" in args.model.lower()):
@@ -98,23 +94,30 @@ def main():
         if (args.tim or args.model or args.file or args.template) and not (args.tim and args.model):
             parser.error("Gunakan --cari sendiri atau bersama --tim dan --model.")
     try:
-        folder = ROOT / "hasil" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
-        folder.mkdir(parents=True)
         referensi = []
-        if args.cari:
-            referensi = cari(args.cari.strip())
-            simpan(folder / "sumber.json", referensi)
-            for item in referensi:
-                print(f"{item['id']} | {item['judul']} | {item['url']}")
-            if not args.tim:
-                return
-        if args.file or not (args.ide or args.cari):
+        if args.agen:
+            bahan, referensi = baca_produksi(args.agen)
+            print("Memakai hasil agen dari berkas. Tidak memanggil model lain.")
+        elif args.tim and not args.model:
+            bahan, referensi = baca_produksi(ROOT / "contoh-tim.json")
+            print("Simulasi offline: delapan jawaban contoh, tanpa AI atau pencarian.")
+        elif args.file or not (args.ide or args.cari):
             path = args.file or ROOT / "contoh.json"
             bahan = periksa(json.loads(path.read_text(encoding="utf-8-sig")))
         else:
             bahan = args.ide or args.cari
+        if args.cari:
+            referensi = cari(args.cari.strip())
+        folder = ROOT / "hasil" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+        folder.mkdir(parents=True)
+        if referensi:
+            simpan(folder / "sumber.json", referensi)
+            for item in referensi:
+                print(f"{item['id']} | {item['judul']} | {item['url']}")
+        if args.cari and not args.tim:
+            return
         template = args.template or "poster"
-        if args.tim:
+        if args.agen or args.tim:
             adegan, visual = tim(bahan, folder, args.model, referensi, template)
         else:
             adegan = proses(bahan, folder, args.model)

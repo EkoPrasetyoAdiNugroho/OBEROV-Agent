@@ -1,10 +1,12 @@
-"""Kontrak keluaran tiap peran dan panggilan ke Ollama lokal."""
+"""Kontrak hasil delapan peran. Koneksi model lokal hanya untuk mode --model."""
 
 from http.client import HTTPConnection, HTTPException
 import json
 from pathlib import Path
+from urllib.parse import urlsplit
 
 PERAN = Path(__file__).resolve().parent / "peran"
+TIM = ("produser", "topik", "riset", "penulis", "visual", "suara", "komposer", "publisher")
 
 
 def teks(batas):
@@ -65,6 +67,29 @@ def periksa(data, peran="penulis", sumber=()):
         if any(not isinstance(t, str) or not t.strip() or len(t) > batas for t in nilai):
             raise ValueError(f"{peran}.{nama}: setiap teks harus berisi 1 sampai {batas} karakter.")
     return data
+
+
+def baca_produksi(path):
+    data = json.loads(path.read_text(encoding="utf-8-sig"))
+    if not isinstance(data, dict):
+        raise ValueError("Produksi harus berupa objek JSON berisi hasil delapan peran.")
+    sumber = data.pop("sumber", [])
+    if not isinstance(sumber, list) or len(sumber) > 3:
+        raise ValueError("sumber harus berupa daftar berisi maksimal 3 rujukan.")
+    for i, item in enumerate(sumber, 1):
+        if not isinstance(item, dict) or item.get("id") != f"S{i}" or not all(
+            isinstance(item.get(k), str) and item[k].strip() for k in ("judul", "url", "cuplikan")
+        ):
+            raise ValueError(f"sumber S{i}: perlu id, judul, url dan cuplikan.")
+        url = urlsplit(item["url"])
+        if url.scheme not in ("http", "https") or not url.hostname:
+            raise ValueError(f"sumber S{i}: gunakan URL HTTP atau HTTPS.")
+    for peran in TIM:
+        periksa(data.get(peran), peran, sumber)
+    tambahan = data.keys() - set(TIM)
+    if tambahan:
+        raise ValueError(f"Kolom produksi tidak dikenal: {', '.join(sorted(tambahan))}.")
+    return data, sumber
 
 
 def panggil(peran, model, bahan):

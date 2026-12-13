@@ -1,4 +1,5 @@
-from io import BytesIO
+from contextlib import redirect_stderr
+from io import BytesIO, StringIO
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -62,6 +63,47 @@ class Latihan(unittest.TestCase):
         with self.assertRaises(ValueError):
             belajar.proses("Ide baru", self.folder, "model-uji")
         self.assertEqual(list(self.folder.iterdir()), [])
+
+    def jalankan_agen(self, data, *opsi):
+        path = self.folder / "produksi.json"
+        path.write_text(json.dumps(data), encoding="utf-8")
+        with patch.object(belajar, "ROOT", self.folder), patch(
+            "sys.argv", ["belajar.py", "--agen", str(path), *opsi]
+        ), redirect_stderr(StringIO()) as pesan:
+            try:
+                belajar.main()
+            except SystemExit as exc:
+                return exc.code, pesan.getvalue()
+        return 0, pesan.getvalue()
+
+    @patch("cari.urlopen", side_effect=AssertionError("Pencarian tidak diminta"))
+    @patch("agen.HTTPConnection", side_effect=AssertionError("Model kedua tidak diminta"))
+    def test_agen_aktif_tanpa_server_model(self, _model, _web):
+        data = json.loads(Path(__file__).with_name("contoh-tim.json").read_bytes())
+        data["penulis"] = {**self.bahan, "isi": ["Satu dua tiga empat lima enam tujuh delapan."]}
+        data["suara"]["tempo"] = "santai"
+        data["visual"]["transisi"] = "buka"
+        data["sumber"] = [{"id": "S1", "judul": "Bahan kelas", "url": "https://id.wikipedia.org",
+                           "cuplikan": "Perbandingan harga."}]
+        data["riset"]["rujukan"] = "S1"
+        status, pesan = self.jalankan_agen(data, "--template", "kaset", "--teks")
+        self.assertEqual(status, 0, pesan)
+        hasil, = (self.folder / "hasil").iterdir()
+        self.assertEqual(json.loads((hasil / "naskah.json").read_bytes()), data["penulis"])
+        self.assertEqual(json.loads((hasil / "sumber.json").read_bytes()), data["sumber"])
+        self.assertEqual(json.loads((hasil / "visual.json").read_bytes()),
+                         {**data["visual"], "template": "kaset"})
+        adegan = json.loads((hasil / "adegan.json").read_bytes())
+        self.assertEqual(adegan[-1]["mulai"], 9)
+        self.assertEqual(adegan[-1]["isyarat_bunyi"], data["komposer"]["bunyi"])
+
+    def test_agen_tidak_mengisi_peran_kosong_dengan_contoh(self):
+        data = json.loads(Path(__file__).with_name("contoh-tim.json").read_bytes())
+        del data["komposer"]
+        status, pesan = self.jalankan_agen(data, "--teks")
+        self.assertEqual(status, 1, pesan)
+        self.assertIn("komposer", pesan)
+        self.assertFalse(list(self.folder.rglob("naskah.json")))
 
     @patch("cari.urlopen")
     @patch("agen.HTTPConnection")
