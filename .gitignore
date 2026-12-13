@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+hasil/
+.env
+.env.*
+*.local
+*.mp4
+*.zip

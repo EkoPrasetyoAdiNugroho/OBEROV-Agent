@@ -1,0 +1,4 @@
+Sunting draf berdasarkan bahan awal. Gunakan kata sehari-hari.
+Periksa hitungan sederhana. Hapus pengulangan dan klaim yang tidak didukung bahan.
+Pastikan penutup menjawab pertanyaan di judul. Jangan menambah topik baru.
+Keluarkan kembali seluruh naskah dalam format JSON yang diminta, tanpa Markdown.
