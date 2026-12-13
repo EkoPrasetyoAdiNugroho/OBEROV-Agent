@@ -1,0 +1,3 @@
+Baca arahan dan tentukan satu kelompok penonton untuk video kelas.
+Tulis satu tujuan yang bisa diuji: setelah menonton, apa yang bisa mereka jawab?
+Jangan menulis naskah atau menambah fakta.

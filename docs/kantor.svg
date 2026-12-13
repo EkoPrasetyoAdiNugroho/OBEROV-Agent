@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="460" viewBox="0 0 600 184" shape-rendering="crispEdges">
+  <title>OBEROV Learn — One Brief. Eight Roles. One Video.</title>
+  <desc>Delapan anggota tim bekerja di studio dua lantai, di atas kota pada senja hari.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#151735"/><stop offset=".55" stop-color="#333975"/><stop offset="1" stop-color="#9161a3"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#5d61c0"/><stop offset="1" stop-color="#ffa28a"/>
+    </linearGradient>
+    <path id="star" fill="#fff1bb" d="M0-4h1v3h3v1H1v3H0V0h-3v-1h3z"/>
+    <g id="city">
+      <path fill="#323465" d="M0 46V20h5v-7h13v7h9V0h14v25h13V12h22v16h8v-7h14v25z"/>
+      <path fill="#e18888" d="M8 20h3v3H8zm7 7h3v3h-3zm15-21h3v3h-3zm6 0h3v3h-3zm0 6h3v3h-3zm22 5h4v3h-4zm8 6h6v3h-6z"/>
+      <path fill="#1b1b40" d="M0 48V29h7v-4h6v10h18v-5h11v-6h6v-7h2v7h8v14h9v-9h15v-9h6v14h10v14z"/>
+    </g>
+    <g id="brand" fill-rule="evenodd">
+      <path d="M1 0h3v1h1v5H4v1H1V6H0V1h1zm.5 1.5v4h2v-4z"/>
+      <path d="M6 0h4v1h1v2h-1v1h1v2h-1v1H6zm1.5 1.3v1.5h2V1.3zm0 2.9v1.5h2V4.2z"/>
+      <path d="M12 0h5v1.5h-3.5v1.3h3v1.4h-3v1.3H17V7h-5z"/>
+      <path id="r" d="M18 0h4v1h1v3h-1v1h1v2h-1.5V5.5h-1v-1h-1V7H18zm1.5 1.5v1.6h2V1.5z"/>
+      <path d="M25 0h3v1h1v5h-1v1h-3V6h-1V1h1zm.5 1.5v4h2v-4z"/>
+      <path d="M30 0h1.5v4H32v1h1V4h.5V0H35v4h-.7v1.5h-1V7h-1.6V5.5h-1V4H30z"/>
+    </g>
+    <g id="learn" fill-rule="evenodd">
+      <path d="M0 0h1.5v5.5H5V7H0zM6 0h5v1.5H7.5v1.3h3v1.4h-3v1.3H11V7H6z"/>
+      <path d="M13 0h3v1h1v6h-1.5V4.6h-2V7H12V1h1zm.5 1.5v1.7h2V1.5z"/>
+      <use xlink:href="#r"/>
+      <path d="M24 0h1.5v1.5h1V3h1V0H29v7h-1.5V5.5h-1V4h-1v3H24z"/>
+      <path d="M31 0v7h1V6h1.5V5H35V4h1V3h-1V2h-1.5V1H32V0z"/>
+    </g>
+    <g id="window">
+      <path fill="#191934" d="M0 0h62v41H0z"/>
+      <path fill="url(#glass)" d="M3 3h56v35H3z"/>
+      <path fill="#ffcd9d" d="M4 17h14v2H4zm8-2h4v2h-4zm26-4h13v2H38z"/>
+      <path fill="#485298" d="M3 38V27h8v-7h8v9h6v-5h11v6h7v-7h3v-5h6v5h7v15z"/>
+      <path fill="#ffc486" d="M12 23h2v3h-2zm4 0h2v3h-2zm33-2h2v3h-2z"/>
+      <path fill="#302b58" d="M30 2h3v36h-3zM3 9h56v2H3z"/>
+    </g>
+    <g id="floor">
+      <path fill="#44375c" d="M0 0h303v69H0z"/>
+      <use xlink:href="#window" x="10" y="4"/><use xlink:href="#window" x="83" y="4"/>
+      <use xlink:href="#window" x="157" y="4"/><use xlink:href="#window" x="230" y="4"/>
+      <path fill="#ec9068" d="M0 0h303v3H0zM0 60h303v6H0z"/>
+      <path fill="#976069" d="M0 65h303v3H0z"/>
+      <path fill="#ffe397" d="M0 60h303v2H0zM21 3h40v2H21zM96 3h37v2H96zM168 3h40v2h-40zM242 3h38v2h-38z"/>
+      <path fill="#201d43" d="M0 68h303v5H0zM0 0h5v60H0zM298 0h5v60h-5z"/>
+    </g>
+    <g id="person">
+      <path fill="#171730" d="M5 39V24h4v-4H5V4h4V0h20v4h4v16h-4v4h4v15z"/>
+      <path fill="currentColor" d="M8 39V27h5v-4h12v4h5v12z"/>
+      <path fill="#ffc295" d="M9 6h20v14h-4v4H13v-4H9zM6 13h4v5H6z"/>
+      <path fill="#181634" d="M15 12h3v5h-3zm10 0h3v5h-3zm-6 7h5v2h-5z"/>
+      <path fill="#e37a62" d="M11 17h4v2h-4z"/>
+      <path fill="#ffca9b" d="M26 32h7v6h-7z"/>
+    </g>
+    <g id="screen">
+      <path fill="#151633" d="M0 0h30v19H18v3h5v2H7v-2h5v-3H0z"/>
+      <path fill="#595887" d="M2 2h26v14H2z"/>
+      <path fill="#233154" d="M3 4h24v11H3z"/>
+      <path fill="currentColor" d="M5 6h12v2H5zm0 4h7v2H5zm10 0h8v2h-8z"/>
+      <path fill="#ffcb73" d="M24 17h3v1h-3z"/>
+    </g>
+    <g id="plant">
+      <path fill="#226563" d="M0 14V7h5v3h2V0h5v8h5V4h5v9h-4v4H5v-3z"/>
+      <path fill="#6ce4a5" d="M0 6h5v4H0zm7-7h5v5H7zm10 4h5v4h-5z"/>
+      <path fill="#f17f65" d="M4 17h15v5h-2v8H6v-8H4z"/><path fill="#ffc985" d="M4 17h15v3H4z"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h600v184H0z"/>
+  <use xlink:href="#star" x="17" y="22"/><use xlink:href="#star" x="93" y="14"/>
+  <use xlink:href="#star" x="259" y="60"/><use xlink:href="#star" x="557" y="13"/>
+  <use xlink:href="#star" x="588" y="62"/><use xlink:href="#star" x="250" y="140"/>
+  <path fill="#7c81b8" d="M55 23h2v2h-2zm154-3h2v2h-2zm-47-11h2v2h-2zm82 90h2v2h-2zM8 114h2v2H8zm303-99h2v2h-2zm120-6h2v2h-2zm92 4h2v2h-2z"/>
+  <g transform="translate(-12 142)">
+    <use xlink:href="#city"/><use xlink:href="#city" x="98"/><use xlink:href="#city" x="196"/>
+    <use xlink:href="#city" x="294"/><use xlink:href="#city" x="392"/><use xlink:href="#city" x="490"/><use xlink:href="#city" x="588"/>
+  </g>
+  <g transform="translate(27 33)">
+    <use xlink:href="#brand" transform="translate(0 5) scale(6)" fill="#11132e"/>
+    <use xlink:href="#brand" transform="scale(6)" fill="#fff7da"/>
+    <use xlink:href="#learn" transform="translate(0 57) scale(6)" fill="#121632"/>
+    <use xlink:href="#learn" transform="translate(0 52) scale(6)" fill="#ffcb4d"/>
+    <text x="0" y="119" font-family="Verdana, sans-serif" font-weight="bold" font-size="11.5" fill="#fffbec" stroke="#26204c" stroke-width="3" paint-order="stroke" shape-rendering="geometricPrecision">One Brief. Eight Roles. One Video.</text>
+  </g>
+  <g transform="translate(271 28)">
+    <path fill="#171633" d="M-4-5h311v153H-4zM47-16h33v11H47zm212-5h3v16h-3z"/>
+    <path fill="#746087" d="M-1-4h305v4H-1zM50-14h26v5H50z"/>
+    <path fill="#ff6974" d="M258-22h5v5h-5z"/>
+    <use xlink:href="#floor"/><use xlink:href="#floor" y="73"/>
+    <g transform="translate(11 21)">
+      <use xlink:href="#person" color="#f07848"/>
+      <path fill="#322236" d="M4 12V1h5v-4h16v3h6v8H18v3h-6v3H8v-2z"/>
+      <path fill="#ffca51" d="M7 2h6v3H7z"/>
+      <use xlink:href="#screen" x="29" y="15" color="#ffd667"/>
+    </g>
+    <g transform="translate(84 21)">
+      <use xlink:href="#person" color="#67cfaf"/>
+      <path fill="#754259" d="M2 30V2h7v-5h19v5h6v6H21V5h-5v5h-6v20z"/>
+      <path fill="#292039" d="M12 10h18v8H12z"/><path fill="#b3f2ff" d="M14 12h5v4h-5zm9 0h5v4h-5z"/>
+      <use xlink:href="#screen" x="29" y="15" color="#92f7ec"/>
+    </g>
+    <g transform="translate(158 21)">
+      <use xlink:href="#person" color="#ffb841"/>
+      <path fill="#191937" d="M3 18V4h4V0h5v-4h6v3h6v-3h6v5h4v7H17v3h-7v7z"/>
+      <path fill="#bd745c" d="M9 11h4v8h-3v-3H9z"/>
+      <use xlink:href="#screen" x="29" y="15" color="#ffadba"/>
+    </g>
+    <g transform="translate(231 21)">
+      <use xlink:href="#person" color="#c29bfc"/>
+      <path fill="#db7246" d="M3 19H0V2h4v-7h8v6h17v3h3v5H17v4h-6v8H6v5H3z"/>
+      <path fill="#ffe56a" d="M8 3h5v5H8z"/>
+      <use xlink:href="#screen" x="29" y="15" color="#ffc869"/>
+    </g>
+    <g transform="translate(11 94)">
+      <use xlink:href="#person" color="#597cf6"/>
+      <path fill="#283757" d="M3 20V4h5V1h22v6H17v3h-7v10z"/>
+      <path fill="#ff8377" d="M5 6V1h4v-4h18v4h4v3h6v3H5z"/>
+      <use xlink:href="#screen" x="29" y="15" color="#ff899e"/>
+    </g>
+    <g transform="translate(84 94)">
+      <use xlink:href="#person" color="#ee8175"/>
+      <path fill="#332041" d="M0 27V3h5V0h8v-6h11v6h5v3h4v6H22V6h-5v5h-6v16z"/>
+      <path fill="#73d4e7" d="M9 4h6v4H9z"/>
+      <use xlink:href="#screen" x="29" y="15" color="#fecc84"/>
+    </g>
+    <g transform="translate(158 94)">
+      <use xlink:href="#person" color="#41c3b6"/>
+      <path fill="#453068" d="M4 14V0h5v-4h19v4h5v6h-9v3H12v5z"/>
+      <path fill="#fcb543" d="M2 20V5h3v-6h5v-3h16v3H11v3H8v7h4v11z"/>
+      <use xlink:href="#screen" x="29" y="15" color="#94f8bb"/>
+    </g>
+    <g transform="translate(231 94)">
+      <use xlink:href="#person" color="#fea347"/>
+      <path fill="#83384c" d="M4 17V3h5v-5h8v-4h5v4h7v5h4v5H16v3h-5v6z"/>
+      <path fill="#faac51" d="M12 11h7v1h-7zm11 0h6v1h-6z"/>
+      <use xlink:href="#screen" x="29" y="15" color="#95c8ff"/>
+    </g>
+    <use xlink:href="#plant" x="-11" y="30"/><use xlink:href="#plant" x="295" y="103"/>
+  </g>
+</svg>

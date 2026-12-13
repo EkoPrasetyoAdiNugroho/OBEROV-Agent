@@ -1,0 +1,32 @@
+{
+  "produser": {
+    "penonton": "Siswa yang belanja alat tulis untuk kelas.",
+    "tujuan": "Bisa memilih kotak dengan harga per pensil terendah."
+  },
+  "topik": {
+    "pertanyaan": "Bagaimana kotak yang lebih mahal bisa lebih hemat?",
+    "sudut": "Bandingkan isi kedua kotak, lalu hitung biaya satu pensil."
+  },
+  "riset": {
+    "rujukan": "bahan",
+    "catatan": "Rp12.000 dibagi 6 hasilnya Rp2.000. Rp15.000 dibagi 10 hasilnya Rp1.500.",
+    "cek": "Harga ini hanya contoh. Pastikan kedua kotak berisi pensil dengan kualitas setara."
+  },
+  "visual": {
+    "alasan": "Geser dari kotak A ke B supaya siswa bisa mengikuti urutan perbandingan.",
+    "transisi": "geser"
+  },
+  "suara": {
+    "tempo": "normal",
+    "intonasi": "Tekankan kata per saat membacakan harga per pensil."
+  },
+  "komposer": {
+    "momen": "jawaban",
+    "bunyi": "Ketuk dua pensil sekali saat kesimpulan muncul."
+  },
+  "publisher": {
+    "judul": "Kotak yang lebih mahal, pensil yang lebih murah",
+    "deskripsi": "Dua kotak pensil jadi contoh cara membandingkan harga satuan.",
+    "tag": ["pensil", "harga satuan", "matematika"]
+  }
+}

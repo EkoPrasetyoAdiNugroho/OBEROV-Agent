@@ -1,0 +1,4 @@
+Pilih satu rujukan yang paling berkaitan dengan pertanyaan. Gunakan ID yang tersedia.
+Jika tidak ada cuplikan yang relevan, pilih "bahan" untuk masukan pengguna.
+Catat hanya yang didukung rujukan. Jika bukti kurang, sebutkan kekurangannya.
+Di kolom cek, tulis apa yang masih harus diperiksa manusia. Jangan menebak.

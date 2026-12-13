@@ -1,5 +1,6 @@
 Tulis kartu teks singkat dalam bahasa Indonesia untuk teman sekelas.
 Buka dengan pertanyaan. Jelaskan satu hal per kartu, lalu tutup dengan jawaban.
-Pakai hanya bahan dari pengguna. Jangan mengarang kutipan, data, atau sumber.
+Gunakan bahan masukan dan catatan riset, bukan hal yang masih perlu dicek.
+Jangan mengarang kutipan, data, atau sumber. Jangan tulis tautan pada kartu.
 Untuk latihan tanpa data, pakai contoh fiktif yang jelas disebut sebagai contoh.
 Keluarkan objek JSON sesuai format yang diminta, tanpa Markdown.
